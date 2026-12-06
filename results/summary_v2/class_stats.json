@@ -1,0 +1,356 @@
+{
+ "spearman_f1_vs_n_hold": [
+  0.44921765987481027,
+  4.975305415059751e-24,
+  456
+ ],
+ "spearman_f1_vs_train_used": [
+  0.43240243038492,
+  3.366690633239178e-22,
+  456
+ ],
+ "spearman_f1_vs_max_share": [
+  -0.35428742545030106,
+  6.232861618919874e-15,
+  456
+ ],
+ "f1_by_n_hold_FedAvg_nonIID": [
+  [
+   1.0,
+   0.407,
+   0.426,
+   80.0
+  ],
+  [
+   2.0,
+   0.721,
+   0.813,
+   122.0
+  ],
+  [
+   3.0,
+   0.802,
+   0.855,
+   118.0
+  ],
+  [
+   4.0,
+   0.836,
+   0.895,
+   100.0
+  ],
+  [
+   5.0,
+   0.847,
+   0.897,
+   36.0
+  ]
+ ],
+ "f1_by_n_hold_S3": [
+  [
+   1.0,
+   0.492,
+   36.0
+  ],
+  [
+   2.0,
+   0.84,
+   50.0
+  ],
+  [
+   3.0,
+   0.838,
+   19.0
+  ],
+  [
+   4.0,
+   0.865,
+   9.0
+  ]
+ ],
+ "f1_by_n_hold_S4": [
+  [
+   1.0,
+   0.378,
+   36.0
+  ],
+  [
+   2.0,
+   0.646,
+   50.0
+  ],
+  [
+   3.0,
+   0.678,
+   19.0
+  ],
+  [
+   4.0,
+   0.769,
+   9.0
+  ]
+ ],
+ "f1_by_n_hold_FedProx": [
+  [
+   1.0,
+   0.462,
+   36.0
+  ],
+  [
+   2.0,
+   0.837,
+   50.0
+  ],
+  [
+   3.0,
+   0.819,
+   19.0
+  ],
+  [
+   4.0,
+   0.878,
+   9.0
+  ]
+ ],
+ "f1_by_n_hold_FedBN": [
+  [
+   1.0,
+   0.475,
+   36.0
+  ],
+  [
+   2.0,
+   0.821,
+   50.0
+  ],
+  [
+   3.0,
+   0.816,
+   19.0
+  ],
+  [
+   4.0,
+   0.856,
+   9.0
+  ]
+ ],
+ "collapse_f1_lt_0.2_by_group": {
+  "FedBN": 10,
+  "FedProx": 12,
+  "S1": 3,
+  "S2": 4,
+  "S3": 8,
+  "S4": 17,
+  "S5": 11
+ },
+ "collapse_f1_eq_0_by_group": {
+  "FedBN": 3,
+  "FedProx": 3,
+  "S1": 2,
+  "S2": 2,
+  "S3": 2,
+  "S4": 5,
+  "S5": 6
+ },
+ "runs_per_group": {
+  "FedBN": 3,
+  "FedProx": 3,
+  "S1": 3,
+  "S2": 3,
+  "S3": 3,
+  "S4": 3,
+  "S5": 3
+ },
+ "median_train_used_collapsed_vs_others": [
+  94.0,
+  340.5
+ ],
+ "share_single_client_pairs": {
+  "S2": 0.03508771929824561,
+  "S3": 0.3157894736842105,
+  "S4": 0.3157894736842105,
+  "S5": 0.03508771929824561,
+  "FedProx": 0.3157894736842105,
+  "FedBN": 0.3157894736842105
+ },
+ "baseline_vs_fedavg_by_class_type": {
+  "FedProx_s42": {
+   "f1_single_client_baseline": 0.3246212874607738,
+   "f1_single_client_fedavg": 0.38641092228827323,
+   "f1_multi_client_baseline": 0.8190738003851282,
+   "f1_multi_client_fedavg": 0.8478177929727456,
+   "n_single": 9
+  },
+  "FedProx_s43": {
+   "f1_single_client_baseline": 0.5517791212019713,
+   "f1_single_client_fedavg": 0.5433267175643537,
+   "f1_multi_client_baseline": 0.8792220498043141,
+   "f1_multi_client_fedavg": 0.8617264236901006,
+   "n_single": 11
+  },
+  "FedProx_s44": {
+   "f1_single_client_baseline": 0.47752267039094554,
+   "f1_single_client_fedavg": 0.5154316659200808,
+   "f1_multi_client_baseline": 0.8089277134225966,
+   "f1_multi_client_fedavg": 0.8111393405113376,
+   "n_single": 16
+  },
+  "FedBN_s42": {
+   "f1_single_client_baseline": 0.36438165655662735,
+   "f1_single_client_fedavg": 0.38641092228827323,
+   "f1_multi_client_baseline": 0.8462829424918558,
+   "f1_multi_client_fedavg": 0.8478177929727456,
+   "n_single": 9
+  },
+  "FedBN_s43": {
+   "f1_single_client_baseline": 0.4777839083692656,
+   "f1_single_client_fedavg": 0.5433267175643537,
+   "f1_multi_client_baseline": 0.8131270906580307,
+   "f1_multi_client_fedavg": 0.8617264236901006,
+   "n_single": 11
+  },
+  "FedBN_s44": {
+   "f1_single_client_baseline": 0.534299274825455,
+   "f1_single_client_fedavg": 0.5154316659200808,
+   "f1_multi_client_baseline": 0.8078885212792087,
+   "f1_multi_client_fedavg": 0.8111393405113376,
+   "n_single": 16
+  }
+ },
+ "top_confusions_S3_S4": [
+  [
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   "Orange___Haunglongbing_(Citrus_greening)",
+   487
+  ],
+  [
+   "Orange___Haunglongbing_(Citrus_greening)",
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   403
+  ],
+  [
+   "Grape___Black_rot",
+   "Grape___Esca_(Black_Measles)",
+   350
+  ],
+  [
+   "Tomato___Target_Spot",
+   "Tomato___Spider_mites Two-spotted_spider_mite",
+   340
+  ],
+  [
+   "Tomato___Early_blight",
+   "Tomato___Late_blight",
+   269
+  ],
+  [
+   "Pepper,_bell___healthy",
+   "Soybean___healthy",
+   246
+  ],
+  [
+   "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+   "Corn_(maize)___Northern_Leaf_Blight",
+   231
+  ],
+  [
+   "Tomato___Spider_mites Two-spotted_spider_mite",
+   "Tomato___Target_Spot",
+   223
+  ],
+  [
+   "Potato___Late_blight",
+   "Tomato___Late_blight",
+   213
+  ],
+  [
+   "Apple___healthy",
+   "Soybean___healthy",
+   202
+  ],
+  [
+   "Grape___healthy",
+   "Soybean___healthy",
+   168
+  ],
+  [
+   "Tomato___Spider_mites Two-spotted_spider_mite",
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   167
+  ]
+ ],
+ "n_errors_S3_S4": 11586,
+ "YLCV_HLB_client_counts_a0.1": {
+  "42": [
+   [
+    594,
+    482,
+    39,
+    0,
+    390
+   ],
+   [
+    370,
+    0,
+    837,
+    1,
+    1
+   ]
+  ],
+  "43": [
+   [
+    0,
+    5,
+    1242,
+    0,
+    7
+   ],
+   [
+    1,
+    0,
+    1,
+    825,
+    0
+   ]
+  ],
+  "44": [
+   [
+    0,
+    1440,
+    0,
+    0,
+    0
+   ],
+   [
+    1240,
+    0,
+    49,
+    145,
+    166
+   ]
+  ]
+ },
+ "potato_healthy_f1": {
+  "S1_s42": 0.0,
+  "S2_s42": 0.0,
+  "S2_s43": 0.0,
+  "S2_s44": 0.16,
+  "S3_s42": 0.438,
+  "S3_s43": 0.0,
+  "S3_s44": 0.083,
+  "S4_s42": 0.0,
+  "S4_s43": 0.083,
+  "S4_s44": 0.0,
+  "S5_s42": 0.0,
+  "S5_s43": 0.0,
+  "S5_s44": 0.0,
+  "S1_s43": 0.16,
+  "S1_s44": 0.0,
+  "FedProx_s42": 0.16,
+  "FedProx_s43": 0.16,
+  "FedProx_s44": 0.0,
+  "FedBN_s42": 0.357,
+  "FedBN_s43": 0.083,
+  "FedBN_s44": 0.0
+ }
+}
