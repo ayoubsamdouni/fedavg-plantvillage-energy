@@ -1,0 +1,76 @@
+[
+ {
+  "run": "FedBN_s42",
+  "plantdoc_acc": 0.05352986811481769
+ },
+ {
+  "run": "FedBN_s43",
+  "plantdoc_acc": 0.06788207913110939
+ },
+ {
+  "run": "FedBN_s44",
+  "plantdoc_acc": 0.06516679596586501
+ },
+ {
+  "run": "FedProx_s42",
+  "plantdoc_acc": 0.04848719937936385
+ },
+ {
+  "run": "FedProx_s43",
+  "plantdoc_acc": 0.06749418153607448
+ },
+ {
+  "run": "FedProx_s44",
+  "plantdoc_acc": 0.07137315748642359
+ },
+ {
+  "run": "S1_s43",
+  "plantdoc_acc": 0.06516679596586501,
+  "recomputed_acc": 0.9610851951878222,
+  "logged_acc": 0.96109,
+  "diff_images": 0
+ },
+ {
+  "run": "S1_s44",
+  "plantdoc_acc": 0.07370054305663305,
+  "recomputed_acc": 0.9641541861036091,
+  "logged_acc": 0.96415,
+  "diff_images": 0
+ },
+ {
+  "run": "FedBN_s42",
+  "recomputed_acc": 0.8362386447336115,
+  "logged_acc": 0.8362,
+  "diff_images": 0
+ },
+ {
+  "run": "FedBN_s43",
+  "recomputed_acc": 0.7806285293395532,
+  "logged_acc": 0.7806,
+  "diff_images": 0
+ },
+ {
+  "run": "FedBN_s44",
+  "recomputed_acc": 0.788853424993862,
+  "logged_acc": 0.7889,
+  "diff_images": 0
+ },
+ {
+  "run": "FedProx_s42",
+  "recomputed_acc": 0.8275227105327768,
+  "logged_acc": 0.8275,
+  "diff_images": 0
+ },
+ {
+  "run": "FedProx_s43",
+  "recomputed_acc": 0.8378345200098207,
+  "logged_acc": 0.8378,
+  "diff_images": 0
+ },
+ {
+  "run": "FedProx_s44",
+  "recomputed_acc": 0.764055978394304,
+  "logged_acc": 0.7641,
+  "diff_images": 0
+ }
+]
