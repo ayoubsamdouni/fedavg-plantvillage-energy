@@ -6,6 +6,8 @@ This repository accompanies the paper
 >
 > Contact: Ayoub Samdouni, ayoub.samdouni@uit.ac.ma
 
+**Update, 2026:** the extended study (21 runs; reliability, robustness and explanation analyses) is described in `README_v2.md`.
+
 It contains the training scripts used for the experiments, the per-round logs of all 13 runs, the test-set predictions of the 13 final models, the outputs of the post-hoc diagnostics, and the scripts that compute every number, table and figure of the results section from these files. The analysis runs on a laptop in a few seconds; no GPU and no dataset download are needed for it.
 
 ## Setup in brief
